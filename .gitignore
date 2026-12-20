@@ -1,0 +1,5 @@
+raw/
+datasets/
+runs/*/weights/last.pt
+__pycache__/
+*.zip
